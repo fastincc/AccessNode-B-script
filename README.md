@@ -1,9 +1,10 @@
-# V2bX
-A V2board node server based on Xray-Core.
+# AccessNode-B installation scripts
 
-一个基于Xray的V2board节点服务端，支持V2ay,Trojan,Shadowsocks协议
+V2bX installation and management scripts for [fastincc/AccessNode-B](https://github.com/fastincc/AccessNode-B).
 
-Find the source code here: [InazumaV/V2bX](https://github.com/InazumaV/V2bX)
+一个用于安装、更新和管理 AccessNode-B（V2bX）的脚本仓库。
+
+Forked and adapted from [wyx2685/V2bX-script](https://github.com/wyx2685/V2bX-script). Licensed under MPL-2.0.
 
 如对脚本不放心，可使用此沙箱先测一遍再使用：https://killercoda.com/playgrounds/scenario/ubuntu
 
@@ -14,5 +15,11 @@ Find the source code here: [InazumaV/V2bX](https://github.com/InazumaV/V2bX)
 # 一键安装
 
 ```
-wget -N https://raw.githubusercontent.com/wyx2685/V2bX-script/master/install.sh && bash install.sh
+wget -N https://raw.githubusercontent.com/fastincc/AccessNode-B-script/master/install.sh && bash install.sh
+```
+
+安装指定版本：
+
+```bash
+wget -N https://raw.githubusercontent.com/fastincc/AccessNode-B-script/master/install.sh && bash install.sh v0.4.0
 ```
